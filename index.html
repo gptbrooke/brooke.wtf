@@ -26,12 +26,31 @@
     <link rel="shortcut icon" href="/favicon.png">
     <link rel="icon" href="/favicon.png">
     <link rel="preload" href="/fonts/lm-roman-regular-web.woff" as="font" type="font/woff" crossorigin="anonymous">
+    <script defer src="https://cloud.umami.is/script.js" data-website-id="e5b0a97d-e0ee-491b-b717-578a157e4179"></script>
+    <script>
+      // Count each scroll milestone once per page load, including jumps via section links.
+      window.addEventListener("load", () => {
+        const milestones = [25, 50, 75, 100];
+        function measureScroll() {
+          if (!window.umami?.track) return;
+          const distance = document.documentElement.scrollHeight - window.innerHeight;
+          if (distance <= 0) return;
+          const depth = window.scrollY >= distance - 1 ? 100 : 100 * window.scrollY / distance;
+          while (milestones.length && depth >= milestones[0]) {
+            window.umami.track("Scroll " + milestones.shift() + "%");
+          }
+          if (!milestones.length) window.removeEventListener("scroll", measureScroll);
+        }
+        window.addEventListener("scroll", measureScroll, { passive: true });
+        if (window.scrollY > 0) measureScroll();
+      });
+    </script>
   </head>
   <body>
     <div class="little-lives">
-      <a class="ll-skip" href="#top">Skip to content</a>
+      <a data-umami-event="Click Skip to content" class="ll-skip" href="#top">Skip to content</a>
       <header class="ll-site-nav">
-        <nav aria-label="Primary navigation"><a href="#writing">Writing</a><a href="#gatherings">Gatherings</a><a href="#talks">Talks &amp; media</a><a href="#contact">Contact</a></nav>
+        <nav aria-label="Primary navigation"><a data-umami-event="Click Nav writing" href="#writing">Writing</a><a data-umami-event="Click Nav gatherings" href="#gatherings">Gatherings</a><a data-umami-event="Click Nav talks" href="#talks">Talks &amp; media</a><a data-umami-event="Click Nav contact" href="#contact">Contact</a></nav>
       </header>
       <main>
         <section class="ll-chapter ll-hero-chapter" id="top">
@@ -39,33 +58,33 @@
             <div class="ll-readability-field ll-readability-dark">
               <h1><span>Hello, my name is </span>Brooke Bowman <small style="display: block; margin-top: 8px; font-size: 16px; line-height: 1.5; font-weight: 400; letter-spacing: normal; opacity: 0.75;">(aka @gptbrooke)</small></h1>
               <div class="ll-hero-intro">
-                <p>and I’ve lived many lives. I’ve been a commercial fisherman, a sex worker, a drug addict. I spent 2.5 years homeless. Now I think a lot about happiness, community, culture, and how to create conditions where people are most likely to thrive. Some of that work finds expression through<!-- --> <a class="ll-inline-link" href="https://vibe.camp">Vibecamp</a>, a yearly gathering my Twitter friends and I first started dreaming up back in 2021, and where I now serve as co-founder and CEO.</p>
+                <p>and I’ve lived many lives. I’ve been a commercial fisherman, a sex worker, a drug addict. I spent 2.5 years homeless. Now I think a lot about happiness, community, culture, and how to create conditions where people are most likely to thrive. Some of that work finds expression through<!-- --> <a data-umami-event="Click Vibecamp intro" class="ll-inline-link" href="https://vibe.camp">Vibecamp</a>, a yearly gathering my Twitter friends and I first started dreaming up back in 2021, and where I now serve as co-founder and CEO.</p>
               </div>
             </div>
           </div>
-          <div class="ll-interlude ll-boat-interlude"><img class="ll-boat" src="/art/little-lives/boat-v2-clear.webp" alt="A pink-and-teal astronaut perched on a little commercial fishing boat." width="1536" height="1024" decoding="async"><a class="ll-trail" href="#writing" aria-label="Continue to Writing"><svg viewBox="0 0 180 220" fill="none" aria-hidden="true"><path d="M42 12C126 16 158 77 125 105C92 131 55 112 69 88C87 57 145 114 114 162C103 180 88 191 92 210"></path><path d="M80 200L92 211L105 200"></path></svg></a></div>
+          <div class="ll-interlude ll-boat-interlude"><img class="ll-boat" src="/art/little-lives/boat-v2-clear.webp" alt="A pink-and-teal astronaut perched on a little commercial fishing boat." width="1536" height="1024" decoding="async"><a data-umami-event="Click Trail writing" class="ll-trail" href="#writing" aria-label="Continue to Writing"><svg viewBox="0 0 180 220" fill="none" aria-hidden="true"><path d="M42 12C126 16 158 77 125 105C92 131 55 112 69 88C87 57 145 114 114 162C103 180 88 191 92 210"></path><path d="M80 200L92 211L105 200"></path></svg></a></div>
         </section>
         <section class="ll-chapter ll-writing-chapter ll-light-chapter" id="writing">
           <div class="ll-chapter-inner ll-writing-intro ll-reveal">
             <div class="ll-readability-field ll-readability-light">
               <h2>Writing</h2>
               <p>I am writing a memoir! Somehow a life of introspection and a whole lot of drug use combined in just the right way with a near-death experience while homeless to lead to a moment I sometimes refer to as my 'happiness switch' flipping. I became a new person, a person who has since built a life I love and am very proud of. I want to try to tell that story.</p>
-              <p>I may or may not post more personal essays as I continue along this journey—either way, following my<!-- --> <a class="ll-inline-link" href="https://brookebowman.substack.com/">Substack</a> <!-- -->is probably the best way to stay updated if you’d like to read the book when it comes out in a few years. Or ten. We’ll see how quickly I can level up as a writer.</p>
+              <p>I may or may not post more personal essays as I continue along this journey—either way, following my<!-- --> <a data-umami-event="Click Substack" class="ll-inline-link" href="https://brookebowman.substack.com/">Substack</a> <!-- -->is probably the best way to stay updated if you’d like to read the book when it comes out in a few years. Or ten. We’ll see how quickly I can level up as a writer.</p>
             </div>
           </div>
           <div class="ll-chapter-inner ll-essay-layout ll-reveal">
             <article class="ll-essay-feature ll-pico-feature ll-readability-field ll-readability-light">
-              <h3><a class="ll-title-link" href="https://brookebowman.substack.com/p/pico">Pico</a></h3>
+              <h3><a data-umami-event="Click Pico" class="ll-title-link" href="https://brookebowman.substack.com/p/pico">Pico</a></h3>
               <p>The first essay I’ve published about my history. I tell the story of how I met my cat Pico, and how he wound up getting me off the street.</p>
             </article>
             <article class="ll-essay-feature ll-slutcon-feature ll-readability-field ll-readability-light">
               <p class="ll-eyebrow">Also</p>
-              <h3><a class="ll-title-link" href="https://brookebowman.substack.com/p/slutcon-was-not-just-for-the-boys">SlutCon was not just for the boys</a></h3>
+              <h3><a data-umami-event="Click SlutCon" class="ll-title-link" href="https://brookebowman.substack.com/p/slutcon-was-not-just-for-the-boys">SlutCon was not just for the boys</a></h3>
               <p>Sometimes I go to other people’s events and write about them too!</p>
             </article>
             <div class="ll-writing-scene"><img src="/art/little-lives/writing-v1-clear.webp" alt="A pink-and-teal astronaut concentrating on writing in a notebook." width="1536" height="1024" loading="lazy" decoding="async"></div>
           </div>
-          <div class="ll-interlude "><a class="ll-trail" href="#gatherings" aria-label="Continue to Gatherings"><svg viewBox="0 0 180 220" fill="none" aria-hidden="true"><path d="M42 12C126 16 158 77 125 105C92 131 55 112 69 88C87 57 145 114 114 162C103 180 88 191 92 210"></path><path d="M80 200L92 211L105 200"></path></svg></a></div>
+          <div class="ll-interlude "><a data-umami-event="Click Trail gatherings" class="ll-trail" href="#gatherings" aria-label="Continue to Gatherings"><svg viewBox="0 0 180 220" fill="none" aria-hidden="true"><path d="M42 12C126 16 158 77 125 105C92 131 55 112 69 88C87 57 145 114 114 162C103 180 88 191 92 210"></path><path d="M80 200L92 211L105 200"></path></svg></a></div>
         </section>
         <section class="ll-chapter ll-gatherings-chapter ll-light-chapter" id="gatherings">
           <div class="ll-chapter-inner ll-gathering-intro ll-reveal">
@@ -76,12 +95,12 @@
           </div>
           <div class="ll-chapter-inner ll-gathering-details ll-reveal">
             <div class="ll-gathering-list ll-readability-field ll-readability-light">
-              <a class="ll-text-link ll-gathering-title-link" href="https://vibe.camp/">Vibecamp</a>
+              <a data-umami-event="Click Vibecamp gatherings" class="ll-text-link ll-gathering-title-link" href="https://vibe.camp/">Vibecamp</a>
               <p class="ll-gathering-description">Vibecamp is a four-day gathering for the curious, kind weirdos of the world, held every June in Maryland.</p>
               <div class="ll-camp-scene"><img src="/art/little-lives/camp-v2-clear.webp" alt="The pink-and-teal astronaut and a ring-tailed lemur sharing a little campfire." width="1536" height="1024" loading="lazy" decoding="async"></div>
             </div>
           </div>
-          <div class="ll-interlude "><a class="ll-trail" href="#talks" aria-label="Continue to Talks and Media"><svg viewBox="0 0 180 220" fill="none" aria-hidden="true"><path d="M42 12C126 16 158 77 125 105C92 131 55 112 69 88C87 57 145 114 114 162C103 180 88 191 92 210"></path><path d="M80 200L92 211L105 200"></path></svg></a></div>
+          <div class="ll-interlude "><a data-umami-event="Click Trail talks" class="ll-trail" href="#talks" aria-label="Continue to Talks and Media"><svg viewBox="0 0 180 220" fill="none" aria-hidden="true"><path d="M42 12C126 16 158 77 125 105C92 131 55 112 69 88C87 57 145 114 114 162C103 180 88 191 92 210"></path><path d="M80 200L92 211L105 200"></path></svg></a></div>
         </section>
         <section class="ll-chapter ll-talks-chapter ll-dark-chapter" id="talks">
           <div class="ll-chapter-inner ll-talks-content">
@@ -91,22 +110,22 @@
             </header>
             <div class="ll-featured-conversations">
               <p class="ll-eyebrow ll-warm">Recent conversations</p>
-              <div class="ll-talk-grid"><a class="ll-talk ll-featured-talk ll-readability-field ll-readability-dark" href="https://www.frontier.thefai.org/p/vibechamps-with-brooke-bowman-and"><p class="ll-eyebrow ll-warm">The Frontier / FAI<!-- --> · <!-- -->2026<!-- --> · podcast</p><h3>VibeChamps with Brooke Bowman and Samuel Hammond</h3><span class="ll-media-action">Listen</span></a><a class="ll-talk ll-featured-talk ll-readability-field ll-readability-dark" href="https://themetagame.substack.com/p/32-brooke-bowman-cultivating-agency"><p class="ll-eyebrow ll-warm">The Metagame<!-- --> · <!-- -->2025<!-- --> · podcast</p><h3>Cultivating Agency, Building Vibecamp and Overcoming Heroin Addiction</h3><span class="ll-media-action">Listen</span></a></div>
+              <div class="ll-talk-grid"><a data-umami-event="Click The Frontier" class="ll-talk ll-featured-talk ll-readability-field ll-readability-dark" href="https://www.frontier.thefai.org/p/vibechamps-with-brooke-bowman-and"><p class="ll-eyebrow ll-warm">The Frontier / FAI<!-- --> · <!-- -->2026<!-- --> · podcast</p><h3>VibeChamps with Brooke Bowman and Samuel Hammond</h3><span class="ll-media-action">Listen</span></a><a data-umami-event="Click The Metagame" class="ll-talk ll-featured-talk ll-readability-field ll-readability-dark" href="https://themetagame.substack.com/p/32-brooke-bowman-cultivating-agency"><p class="ll-eyebrow ll-warm">The Metagame<!-- --> · <!-- -->2025<!-- --> · podcast</p><h3>Cultivating Agency, Building Vibecamp and Overcoming Heroin Addiction</h3><span class="ll-media-action">Listen</span></a></div>
             </div>
             <details class="ll-more-conversations">
               <summary>More talks &amp; media</summary>
-              <div class="ll-talk-list"><a class="ll-talk ll-talk-row ll-readability-field ll-readability-dark" href="https://open.spotify.com/episode/7J8O07w0Sn70kDnUm1HPzn"><p class="ll-eyebrow">The Serene Desiree Podcast<!-- --> · <!-- -->2024<!-- --> · <!-- -->podcast</p><h3>From Rock Bottom to Founding a Global Movement</h3><span class="ll-media-action">Listen</span></a><a class="ll-talk ll-talk-row ll-readability-field ll-readability-dark" href="https://newsletter.amanswork.com/p/community-building-with-brooke-bowman"><p class="ll-eyebrow">A Man’s Work<!-- --> · <!-- -->2024<!-- --> · <!-- -->article</p><h3>Community building with Brooke Bowman</h3><span class="ll-media-action">Read</span></a><a class="ll-talk ll-talk-row ll-readability-field ll-readability-dark" href="https://chartercitiesinstitute.org/podcast/episode-64-building-vibrant-communities-with-brooke-bowman-and-mark-lutter/"><p class="ll-eyebrow">Charter Cities Podcast<!-- --> · <!-- -->2024<!-- --> · <!-- -->podcast</p><h3>Building Vibrant Communities with Brooke Bowman and Mark Lutter</h3><span class="ll-media-action">Listen</span></a><a class="ll-talk ll-talk-row ll-readability-field ll-readability-dark" href="https://www.youtube.com/watch?v=qQss8t_EjIU"><p class="ll-eyebrow">Network State Conference<!-- --> · <!-- -->2023<!-- --> · <!-- -->talk</p><h3>Brooke Bowman on Vibecamp</h3><span class="ll-media-action">Watch</span></a><a class="ll-talk ll-talk-row ll-readability-field ll-readability-dark" href="https://www.youtube.com/watch?v=cuaRBuES0x0"><p class="ll-eyebrow">The Stoa<!-- --> · <!-- -->2022<!-- --> · <!-- -->talk</p><h3>Vibecamp: Looking Forward</h3><span class="ll-media-action">Watch</span></a></div>
+              <div class="ll-talk-list"><a data-umami-event="Click Serene Desiree" class="ll-talk ll-talk-row ll-readability-field ll-readability-dark" href="https://open.spotify.com/episode/7J8O07w0Sn70kDnUm1HPzn"><p class="ll-eyebrow">The Serene Desiree Podcast<!-- --> · <!-- -->2024<!-- --> · <!-- -->podcast</p><h3>From Rock Bottom to Founding a Global Movement</h3><span class="ll-media-action">Listen</span></a><a data-umami-event="Click A Mans Work" class="ll-talk ll-talk-row ll-readability-field ll-readability-dark" href="https://newsletter.amanswork.com/p/community-building-with-brooke-bowman"><p class="ll-eyebrow">A Man’s Work<!-- --> · <!-- -->2024<!-- --> · <!-- -->article</p><h3>Community building with Brooke Bowman</h3><span class="ll-media-action">Read</span></a><a data-umami-event="Click Charter Cities" class="ll-talk ll-talk-row ll-readability-field ll-readability-dark" href="https://chartercitiesinstitute.org/podcast/episode-64-building-vibrant-communities-with-brooke-bowman-and-mark-lutter/"><p class="ll-eyebrow">Charter Cities Podcast<!-- --> · <!-- -->2024<!-- --> · <!-- -->podcast</p><h3>Building Vibrant Communities with Brooke Bowman and Mark Lutter</h3><span class="ll-media-action">Listen</span></a><a data-umami-event="Click Network State" class="ll-talk ll-talk-row ll-readability-field ll-readability-dark" href="https://www.youtube.com/watch?v=qQss8t_EjIU"><p class="ll-eyebrow">Network State Conference<!-- --> · <!-- -->2023<!-- --> · <!-- -->talk</p><h3>Brooke Bowman on Vibecamp</h3><span class="ll-media-action">Watch</span></a><a data-umami-event="Click The Stoa" class="ll-talk ll-talk-row ll-readability-field ll-readability-dark" href="https://www.youtube.com/watch?v=cuaRBuES0x0"><p class="ll-eyebrow">The Stoa<!-- --> · <!-- -->2022<!-- --> · <!-- -->talk</p><h3>Vibecamp: Looking Forward</h3><span class="ll-media-action">Watch</span></a></div>
             </details>
           </div>
           <aside class="ll-press-aside ll-roots-press ll-reveal ll-readability-field ll-readability-dark">
             <h3>Un-de-emphasizing prestige</h3>
             <p>Alright, look: I know I just said that I try to de-emphasize prestige, but this is my personal site, not event comms. Honestly, I’m mostly hoping a literary agent sees this site while I’m working on my memoir draft and decides<!-- --> <em>yes, that’s the one.</em> </p>
-            <p>Anyway, check out the time I told the NYT that peptides were making my<!-- --> <a class="ll-inline-link" href="https://www.nytimes.com/2026/01/03/business/chinese-peptides-silicon-valley.html">hair fall out</a>, the hilarious cartoon<!-- --> <a class="ll-inline-link" href="https://www.youtube.com/watch?t=1004&amp;v=NUm1X2Jvu68&amp;feature=youtu.be">Infographics</a> <!-- -->made based on the article, and that one time Rolling Stone referred to Vibecamp as “<a class="ll-inline-link" href="https://www.rollingstone.com/culture/culture-features/vibecamp-2026-gathering-for-extremely-online-1235592413/">the bowels of the internet</a>.”</p>
+            <p>Anyway, check out the time I told the NYT that peptides were making my<!-- --> <a data-umami-event="Click New York Times" class="ll-inline-link" href="https://www.nytimes.com/2026/01/03/business/chinese-peptides-silicon-valley.html">hair fall out</a>, the hilarious cartoon<!-- --> <a data-umami-event="Click Infographics" class="ll-inline-link" href="https://www.youtube.com/watch?t=1004&amp;v=NUm1X2Jvu68&amp;feature=youtu.be">Infographics</a> <!-- -->made based on the article, and that one time Rolling Stone referred to Vibecamp as “<a data-umami-event="Click Rolling Stone" class="ll-inline-link" href="https://www.rollingstone.com/culture/culture-features/vibecamp-2026-gathering-for-extremely-online-1235592413/">the bowels of the internet</a>.”</p>
           
-<p>On a more earnest note, Tara Isabella Burton wrote a lovely essay for <em>The New Atlantis</em> about her time at the fifth Vibecamp, “<a class="ll-inline-link" href="https://www.thenewatlantis.com/publications/the-garden-at-the-end-of-the-world">The Garden at the End of the World</a>.” And I remain deeply grateful for the support Vibecamp has received, including two Mercatus grants: one from their <a class="ll-inline-link" href="https://www.mercatus.org/announcements/pce-program-announces-fourth-cohort-grant-recipients">Program on Pluralism and Civil Exchange</a> in 2023, one from <a class="ll-inline-link" href="https://marginalrevolution.com/marginalrevolution/2024/02/emergent-ventures-winners-32nd-cohort.html">Emergent Ventures</a> in 2024, and a recent grant facilitated through <a class="ll-inline-link" href="https://www.lightconecommons.com/">Lightcone Commons</a>.</p>
+<p>On a more earnest note, Tara Isabella Burton wrote a lovely essay for <em>The New Atlantis</em> about her time at the fifth Vibecamp, “<a data-umami-event="Click The New Atlantis" class="ll-inline-link" href="https://www.thenewatlantis.com/publications/the-garden-at-the-end-of-the-world">The Garden at the End of the World</a>.” And I remain deeply grateful for the support Vibecamp has received, including two Mercatus grants: one from their <a data-umami-event="Click Pluralism and Civil Exchange" class="ll-inline-link" href="https://www.mercatus.org/announcements/pce-program-announces-fourth-cohort-grant-recipients">Program on Pluralism and Civil Exchange</a> in 2023, one from <a data-umami-event="Click Emergent Ventures" class="ll-inline-link" href="https://marginalrevolution.com/marginalrevolution/2024/02/emergent-ventures-winners-32nd-cohort.html">Emergent Ventures</a> in 2024, and a recent grant facilitated through <a data-umami-event="Click Lightcone Commons" class="ll-inline-link" href="https://www.lightconecommons.com/">Lightcone Commons</a>.</p>
   
           </aside>
-          <div class="ll-interlude "><a class="ll-trail" href="#contact" aria-label="Continue to Contact"><svg viewBox="0 0 180 220" fill="none" aria-hidden="true"><path d="M42 12C126 16 158 77 125 105C92 131 55 112 69 88C87 57 145 114 114 162C103 180 88 191 92 210"></path><path d="M80 200L92 211L105 200"></path></svg></a></div>
+          <div class="ll-interlude "><a data-umami-event="Click Trail contact" class="ll-trail" href="#contact" aria-label="Continue to Contact"><svg viewBox="0 0 180 220" fill="none" aria-hidden="true"><path d="M42 12C126 16 158 77 125 105C92 131 55 112 69 88C87 57 145 114 114 162C103 180 88 191 92 210"></path><path d="M80 200L92 211L105 200"></path></svg></a></div>
         </section>
         <footer class="ll-chapter ll-contact-chapter ll-dark-chapter" id="contact" aria-labelledby="contact-heading">
           <div class="ll-chapter-inner">
@@ -115,9 +134,9 @@
               <div class="ll-contact-astronaut"><img src="/art/little-lives/mail-v1-clear.webp" alt="A little pink-and-teal astronaut posting a letter in a teal mailbox." width="1536" height="1024" loading="lazy" decoding="async"></div>
               <h2 id="contact-heading">Contact</h2>
               <p class="ll-contact-prompt">If you’d like to invite me to your parties, write me long romantic letters on the meaning of life, collaborate with me on some project, OR if you’re a literary agent who’d like to get in touch, you can contact me via any of these:</p>
-              <a class="ll-contact-email" href="mailto:hello@brooke.wtf">Email me</a>
-              <div class="ll-socials" aria-label="Contact links"><a href="https://x.com/gptbrooke">Twitter</a><a href="https://www.linkedin.com/in/brooke-bowman-834100255/">LinkedIn</a><a href="https://www.instagram.com/gptbrooke">Instagram</a></div>
-              <div class="ll-page-controls"><a class="ll-back-to-top" href="#top">Back to top</a></div>
+              <a data-umami-event="Click Email" class="ll-contact-email" href="mailto:hello@brooke.wtf">Email me</a>
+              <div class="ll-socials" aria-label="Contact links"><a data-umami-event="Click Twitter" href="https://x.com/gptbrooke">Twitter</a><a data-umami-event="Click LinkedIn" href="https://www.linkedin.com/in/brooke-bowman-834100255/">LinkedIn</a><a data-umami-event="Click Instagram" href="https://www.instagram.com/gptbrooke">Instagram</a></div>
+              <div class="ll-page-controls"><a data-umami-event="Click Back to top" class="ll-back-to-top" href="#top">Back to top</a></div>
             </div>
           </div>
         </footer>
